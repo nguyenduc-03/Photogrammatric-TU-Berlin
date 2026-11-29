@@ -1,0 +1,21 @@
+(venv) MacBookAir:pcv3_py_qtt truongquocthong$ ../pcv2_py_qtt/venv/bin/python main.py box_photo2.jpg points.txt 
+Click the image points in the same order as the 3D points listed in the file.
+Press ESC when you are done.
+Calibration matrix K:
+ [[3.26102616e+03 3.63551187e+01 1.26739179e+03]
+ [0.00000000e+00 3.26362943e+03 2.17363630e+03]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+Rotation matrix R:
+ [[ 0.66714349 -0.73930394 -0.0913742 ]
+ [-0.52545949 -0.38009129 -0.76119835]
+ [ 0.52802641  0.55584197 -0.6420497 ]]
+
+Interpretation:
+ principal distance: 3261.026161
+skew (deg): 90.638728
+aspect ratio: 1.000798
+principal point: (1267.391785, 2173.636302)
+omega (deg): -139.116264
+phi (deg): 31.872204
+kappa (deg): 38.224884
+camera location: (-155.434099, -134.623365, 311.070446)

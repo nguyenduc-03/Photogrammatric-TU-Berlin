@@ -1,0 +1,8 @@
+Points in real-world coordinates in format (x,y,z) in mm
+
+0 0 0
+0 100 0
+0 0 115
+0 100 115
+200 0 115
+200 100 115
