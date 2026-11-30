@@ -1,0 +1,21 @@
+(.venv) celine@Celines-MacBook-Pro pcv3_py_ac % python main.py calibration.jpeg points.txt
+Click the image points in the same order as the 3D points listed in the file.
+Press ESC when you are done.
+Calibration matrix K:
+ [[ 3.1617639e+03 -3.1161953e+01  1.6771942e+03]
+ [ 0.0000000e+00  3.1757153e+03  2.0153269e+03]
+ [ 0.0000000e+00  0.0000000e+00  1.0000000e+00]]
+Rotation matrix R:
+ [[ 0.83196765 -0.5536546   0.03600593]
+ [-0.18412896 -0.3367404  -0.9234189 ]
+ [ 0.52337974  0.7616249  -0.38210097]]
+
+Interpretation:
+ principal distance: 3161.763873
+skew (deg): 89.435318
+aspect ratio: 1.004413
+principal point: (1677.194214, 2015.326904)
+omega (deg): -116.642546
+phi (deg): 31.559234
+kappa (deg): 12.479398
+camera location: (-26.272594, -58.570263, 69.463593)
