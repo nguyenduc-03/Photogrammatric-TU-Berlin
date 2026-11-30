@@ -110,7 +110,6 @@ def solve_dlt_camera(A: np.ndarray) -> np.ndarray:
 
 def decondition_camera(T_2d: np.ndarray, T_3d: np.ndarray, P: np.ndarray) -> np.ndarray:
     """Undo conditioning on the estimated projection matrix."""
-    # TO DO !!!
     T2d_inv = np.linalg.inv(T_2d)
     P_decond = T2d_inv @ P @ T_3d
     return P_decond.astype(np.float32)
